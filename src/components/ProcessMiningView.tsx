@@ -198,7 +198,10 @@ export const ProcessMiningView: React.FC<ProcessMiningViewProps> = ({
           </div>
 
           {/* Interactive Swimlane DFG SVG */}
-          <div className="overflow-x-auto p-4 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:16px_16px]">
+          <div className="lg:hidden px-4 py-1.5 bg-violet-50 border-b border-violet-100 text-[11px] font-medium text-violet-700 text-center">
+            ← Swipe horizontally to explore the full process map & tap any node →
+          </div>
+          <div className="overflow-x-auto p-3 sm:p-4 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:16px_16px]">
             <svg
               width={layout.totalW}
               height={layout.totalH}

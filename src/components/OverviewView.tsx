@@ -72,8 +72,8 @@ export const OverviewView: React.FC<OverviewViewProps> = ({ dataset, onNavigate 
   return (
     <div className="space-y-6">
       {/* Executive Hero Banner */}
-      <div className="bg-gradient-to-br from-[#0F172A] via-[#1E1B4B] to-[#312E81] rounded-2xl p-7 text-white shadow-xl relative overflow-hidden">
-        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+      <div className="bg-gradient-to-br from-[#0F172A] via-[#1E1B4B] to-[#312E81] rounded-2xl p-5 sm:p-7 text-white shadow-xl relative overflow-hidden">
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center">
           <div className="lg:col-span-8 space-y-3">
             <div className="flex flex-wrap items-center gap-2">
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-violet-500/30 border border-violet-400/40 text-violet-100">
@@ -83,7 +83,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({ dataset, onNavigate 
                 {dataset.clientArchetype}
               </span>
             </div>
-            <h2 className="text-2xl font-extrabold tracking-tight">{dataset.name}</h2>
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight">{dataset.name}</h2>
             <p className="text-sm text-slate-200/90 leading-relaxed max-w-3xl">
               {dataset.executiveSummary}
             </p>

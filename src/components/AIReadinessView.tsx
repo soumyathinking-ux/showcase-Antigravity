@@ -146,15 +146,15 @@ export const AIReadinessView: React.FC<AIReadinessViewProps> = ({ dataset }) => 
             </div>
           </div>
 
-          <div className="h-80 relative">
-            <div className="absolute top-2 left-14 text-[10px] font-bold text-sky-600 bg-sky-50 px-2 py-0.5 rounded z-10">
-              ⚡ Deterministic RPA / API
+          <div className="h-72 sm:h-80 relative">
+            <div className="absolute top-1.5 left-10 sm:left-14 text-[9px] sm:text-[10px] font-bold text-sky-600 bg-sky-50/90 px-1.5 sm:px-2 py-0.5 rounded z-10">
+              ⚡ RPA / API
             </div>
-            <div className="absolute top-2 right-4 text-[10px] font-bold text-violet-700 bg-violet-50 px-2 py-0.5 rounded z-10">
-              🤖 Autonomous Agent / 🛡️ HITL Copilot
+            <div className="absolute top-1.5 right-2 sm:right-4 text-[9px] sm:text-[10px] font-bold text-violet-700 bg-violet-50/90 px-1.5 sm:px-2 py-0.5 rounded z-10">
+              🤖 Agent / 🛡️ HITL
             </div>
-            <div className="absolute bottom-10 right-4 text-[10px] font-bold text-slate-600 bg-slate-100 px-2 py-0.5 rounded z-10">
-              👤 Human-Owned Judgment
+            <div className="absolute bottom-9 right-2 sm:right-4 text-[9px] sm:text-[10px] font-bold text-slate-600 bg-slate-100/90 px-1.5 sm:px-2 py-0.5 rounded z-10">
+              👤 Human Judgment
             </div>
 
             <ResponsiveContainer width="100%" height="100%">
